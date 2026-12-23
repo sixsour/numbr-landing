@@ -1,0 +1,7 @@
+numbr.siteseven.by {
+	root * /srv/numbr-landing/current
+	encode zstd gzip
+	redir /go https://t.me/numbr_ai_bot?startapp 302
+	redir /go/ https://t.me/numbr_ai_bot?startapp 302
+	file_server
+}

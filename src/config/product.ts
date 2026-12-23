@@ -1,7 +1,7 @@
 export const product = {
   name: 'Numbr',
   botHandle: '@numbr_ai_bot',
-  botUrl: 'https://t.me/numbr_ai_bot',
+  botUrl: '/go',
   title: 'Numbr — учёт расходов голосом в Telegram',
   description:
     'Назовите сумму и покупку обычными словами — Numbr распознает расход, подберёт категорию и покажет, куда уходят деньги.',

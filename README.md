@@ -19,4 +19,8 @@ npm run build
 | `src/pages/` | Главная, политика конфиденциальности и условия |
 | `src/styles/global.css` | Дизайн-система и адаптивность |
 
-Основной CTA ведёт в `@numbr_ai_bot`. Канонический адрес по умолчанию — `https://numbr.app`; его можно заменить через `SITE_URL` при сборке.
+## Публикация
+
+Лендинг работает на https://numbr.siteseven.by/. Кнопки ведут на /go, где Caddy отвечает редиректом 302 на https://t.me/numbr_ai_bot?startapp. Адреса canonical, Open Graph и sitemap используют SITE_URL из окружения сборки либо основной домен.
+
+На сервере hb статика из dist хранится в /srv/numbr-landing/releases/<версия>. Символическая ссылка /srv/numbr-landing/current указывает на активную версию. Блок deploy/Caddyfile входит в общий /etc/caddy/Caddyfile на сервере. При обновлении статики достаточно переключить ссылку на новый каталог.
