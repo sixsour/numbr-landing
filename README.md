@@ -21,6 +21,6 @@ npm run build
 
 ## Публикация
 
-Лендинг работает на https://numbr.siteseven.by/. Кнопки ведут на /go, где Caddy отвечает редиректом 302 на https://t.me/numbr_ai_bot?startapp. Адреса canonical, Open Graph и sitemap используют SITE_URL из окружения сборки либо основной домен.
+Лендинг работает на https://numbr.siteseven.io/. Старый домен numbr.siteseven.by возвращает 301 на основной домен с сохранением пути и параметров запроса. Кнопки ведут на /go, где Caddy отвечает редиректом 302 на https://t.me/numbr_ai_bot?startapp. Адреса canonical, Open Graph и sitemap используют SITE_URL из окружения сборки либо основной домен.
 
 На сервере hb статика из dist хранится в /srv/numbr-landing/releases/<версия>. Символическая ссылка /srv/numbr-landing/current указывает на активную версию. Блок deploy/Caddyfile входит в общий /etc/caddy/Caddyfile на сервере. При обновлении статики достаточно переключить ссылку на новый каталог.
